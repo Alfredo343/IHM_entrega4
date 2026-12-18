@@ -1,0 +1,22 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Main.qml</file>
+        <file>Principal.qml</file>
+        <file>ResumenView.qml</file>
+        <file>ZonasView.qml</file>
+        <file>ZonaDetalle.qml</file>
+        <file>ActuadoresView.qml</file>
+        <file>AlarmasView.qml</file>
+        <file>AjustesView.qml</file>
+        <file>Tarjeta.qml</file>
+        <file>TarjetaZona.qml</file>
+        <file>Indicador.qml</file>
+        <file>Etiqueta.qml</file>
+        <file>Inerte.qml</file>
+        <file>FilaZona.qml</file>
+        <file>FilaActuador.qml</file>
+        <file>FilaAlarma.qml</file>
+        <file>estilo/Estilo.qml</file>
+        <file>estilo/qmldir</file>
+    </qresource>
+</RCC>
